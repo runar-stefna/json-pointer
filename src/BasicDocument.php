@@ -225,6 +225,7 @@ final class BasicDocument implements Document, WritableDocument
 
 	private function unescape(string $token): string
 	{
+		$token = urldecode($token);
 		if (preg_match('/~[^01]/', $token)) {
 			throw InvalidPointer::syntax($token);
 		}
