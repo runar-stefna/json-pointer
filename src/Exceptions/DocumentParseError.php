@@ -17,7 +17,7 @@ final class DocumentParseError extends \RuntimeException
 		));
 	}
 
-	public static function invalidContent(string $file, string $errorMessage = null): self
+	public static function invalidContent(string $file, ?string $errorMessage = null): self
 	{
 		$message = sprintf(
 			'File "%s" don\'t seam to contain a valid json/yaml document',
